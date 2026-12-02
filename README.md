@@ -6,6 +6,12 @@ FOLDR is a lightweight command-line utility that automatically organizes files i
 
 **One command. A cleaner computer.**
 
+## Getting Started
+
+New to FOLDR? Follow our step-by-step installation and usage guide:
+
+**[Read the FOLDR Getting Started Guide](Getting-Started.md)**
+
 ## ✨ Features
 
 - **Automatic organization:** Sort files into categories such as Images, Documents, Videos, Music, Spreadsheets, and Archives.
